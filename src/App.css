@@ -1,0 +1,66 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+  min-height:100vh;
+}
+
+.container{
+    text-align: center;
+padding:20px;
+}
+
+.search-box{
+margin:20px;
+}
+.search-box input{
+  padding:10px;
+  border-radius:8px;
+  border:none;
+}
+
+.search-box button{
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  background:#6c63ff;
+  color:white;
+  cursor:pointer;
+}
+
+input{
+padding:10px;
+width:250px;
+}
+
+button{
+padding:10px;
+margin-left:10px;
+cursor:pointer;
+}
+
+.movie-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+margin-top:30px;
+}
+
+.movie-card{
+  background:white;
+  padding:15px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.movie-card:hover{
+  transform:scale(1.05);
+}
+
+.movie-card img{
+width:100%;
+border-radius:10px;
+}
